@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="Valentin Klein Antunes — Agentic AI Developer" width="100%">
+  <img src="assets/banner.webp" alt="Valentin Antunes — Agentic AI Developer" width="100%">
 </p>
 
 <p align="center">
@@ -17,6 +17,7 @@
   <tr><td><b>Foco</b></td><td>IA agêntica, automações e segurança cibernética</td></tr>
   <tr><td><b>Cidade</b></td><td>Brasília, DF</td></tr>
   <tr><td><b>Idiomas</b></td><td>Português e Inglês</td></tr>
+  <tr><td><b>Status</b></td><td>Aberto a oportunidades e projetos</td></tr>
 </table>
 </div>
 
