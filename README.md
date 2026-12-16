@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://valentin.dev.br"><img src="https://img.shields.io/badge/Site-valentin.dev.br-5b8cff?style=for-the-badge&labelColor=0a0f1c" alt="Site"></a>
-  <a href="mailto:contato@valentin.dev.br"><img src="https://img.shields.io/badge/Email-contato%40valentin.dev.br-5b8cff?style=for-the-badge&labelColor=0a0f1c" alt="Email"></a>
   <a href="https://www.linkedin.com/in/valentin-antunes-279a30207"><img src="https://img.shields.io/badge/LinkedIn-Valentin%20Antunes-5b8cff?style=for-the-badge&logo=linkedin&logoColor=5b8cff&labelColor=0a0f1c" alt="LinkedIn"></a>
 </p>
 
